@@ -56,7 +56,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("dev.detekt:detekt-api:2.0.0-alpha.6")
+    compileOnly("dev.detekt:detekt-api:2.0.0-alpha.7")
 
     testImplementation(kotlin("test"))
     testImplementation("dev.detekt:detekt-test:2.0.0-alpha.6")
