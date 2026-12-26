@@ -59,7 +59,7 @@ dependencies {
     compileOnly("dev.detekt:detekt-api:2.0.0-alpha.6")
 
     testImplementation(kotlin("test"))
-    testImplementation("dev.detekt:detekt-test:2.0.0-alpha.6")
+    testImplementation("dev.detekt:detekt-test:2.0.0-alpha.8")
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
